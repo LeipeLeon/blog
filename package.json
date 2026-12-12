@@ -9,7 +9,7 @@
     "esbuild-dev": "npm run shoelace:copy-assets && node esbuild.config.js --watch"
   },
   "devDependencies": {
-    "cssnano": "^9.9.0",
+    "cssnano": "^10.0.0",
     "esbuild": "^0.28.2",
     "postcss": "^8.5.33",
     "postcss-color-mod-function": "^4.1.1",
